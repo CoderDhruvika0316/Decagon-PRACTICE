@@ -1,0 +1,16 @@
+import turtle
+turtle.Screen().bgcolor("light blue")
+turtle.Screen().setup(700, 700)
+
+decagon = turtle.Turtle()
+sides = 10
+side_length = 100
+angle = 360 / sides
+
+for I in range(sides):
+    decagon.fillcolor("white")
+    decagon.shapesize(2)    
+    decagon.forward(side_length)
+    decagon.right(angle)
+    
+turtle.done()
